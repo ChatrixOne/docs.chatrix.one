@@ -8,6 +8,10 @@
 
 Hello and welcome to **Chatrix.One**! A Bulgarian **XMPP** server for free, end-to-end encrypted communication, without telemetry and no ads. Freely send messages, emojis, pictures, files and locations. Enjoy quality voice and video calls in real time. Wishing you pleasant moments with your family, friends and loved ones!
 
+<div class="cx-home-cta" markdown>
+[Chatrix.One :octicons-arrow-right-24:](https://chatrix.one/){ .md-button .md-button--primary }
+</div>
+
 
 ## Features
 
