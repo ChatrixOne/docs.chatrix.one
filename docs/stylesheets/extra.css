@@ -1461,3 +1461,7 @@ code, kbd, pre, .md-typeset code, .md-typeset pre {
   .md-typeset .cx-home-logo img { width: 88px; height: 88px; }
 }
 .md-typeset h1.cx-home-title { text-align: center; }
+
+/* Home page: button to the website, under the welcome text */
+.md-typeset .cx-home-cta { text-align: center; margin: 1.2rem 0 0.4rem; }
+.md-typeset .cx-home-cta p { margin: 0; }
