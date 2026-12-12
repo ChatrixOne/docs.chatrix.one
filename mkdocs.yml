@@ -137,6 +137,7 @@ nav:
 # Hooks
 hooks:
   - hooks/keep_bg_404.py
+  - hooks/redirects.py
 
 # Plugins
 plugins:
