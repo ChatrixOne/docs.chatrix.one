@@ -1092,6 +1092,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#защо-не-мога-да-отговоря-на-бота" class="md-nav__link">
+    <span class="md-ellipsis">
+      Защо не мога да отговоря на Бота?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#защо-получавам-съобщение-за-невалиден-ssltls-сертификат" class="md-nav__link">
     <span class="md-ellipsis">
       Защо получавам съобщение за невалиден SSL/TLS сертификат?
@@ -2152,6 +2161,17 @@
 <li>При множество опити за неправомерен достъп до услугата, <abbr title="Internet Protocol">IP</abbr> адресът се блокира за шест часа.</li>
 </ul>
 <p>Проверете и дали регистрацията е отворена: <a href="/status#регистрация-на-профил">Регистрация на профил</a> в страницата Статус трябва да е обозначена като <span class="keys"><kbd>ОТВОРЕНА</kbd></span>. Във всички останали случаи опитайте отново по-късно. Всички начини за регистрация са описани в раздел <a href="/account/registration#начини-за-регистриране-на-профил">Регистрация</a>.</p>
+<h2 id="защо-не-мога-да-отговоря-на-бота">Защо не мога да отговоря на Бота?<a class="headerlink" href="#защо-не-мога-да-отговоря-на-бота" title="Permanent link">&para;</a></h2>
+<p>След регистрация Ботът може да Ви изпрати въпрос, с който проверява дали сте човек (тестът <strong><abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> or Not</strong>). Ботът не може да чете криптирани съобщения. Ако в чата с него е включено <abbr title="Multi-End Message and Object Encryption">OMEMO</abbr>, отговорът Ви пристига като нечетим текст и Ботът не може да го провери. Изключете криптирането само в този чат и изпратете некриптирания отговор отново:</p>
+<ul>
+<li>Chatrix.One и Conversations: докоснете катинара <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 17a2 2 0 0 0 2-2 2 2 0 0 0-2-2 2 2 0 0 0-2 2 2 2 0 0 0 2 2m6-9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2h1V6a5 5 0 0 1 5-5 5 5 0 0 1 5 5v2zm-6-5a3 3 0 0 0-3 3v2h6V6a3 3 0 0 0-3-3"/></svg></span> в горната част на чата и изберете <strong>Некриптирано</strong>;</li>
+<li>Gajim: щракнете върху катинара до полето за писане и изключете криптирането.</li>
+</ul>
+<p>Промяната важи само за чата с Бота. Всички останали разговори остават криптирани.</p>
+<div class="admonition warning">
+<p class="admonition-title">Внимание</p>
+<p>Профил, който не е отговорил на теста <strong><abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> or Not</strong>, се маркира за изтриване. Вижте <a href="/terms#допълнителни">Условия</a>.</p>
+</div>
 <h2 id="защо-получавам-съобщение-за-невалиден-ssltls-сертификат">Защо получавам съобщение за невалиден <strong><abbr title="Secure Sockets Layer">SSL</abbr>/<abbr title="Transport Layer Security">TLS</abbr></strong> сертификат?<a class="headerlink" href="#защо-получавам-съобщение-за-невалиден-ssltls-сертификат" title="Permanent link">&para;</a></h2>
 <p>Вероятно използвате устройство с остаряла операционна система (<strong>Android</strong> 6 или 7). Можете ръчно да приемете сертификата.</p>
 <div class="admonition warning">
