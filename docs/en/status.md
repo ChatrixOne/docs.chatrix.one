@@ -104,6 +104,28 @@ Ping is the average of the last 24 hours. Charts and the incident history are on
 
 ## Update history
 
+### 27.11.2026
+
+#### Chatrix.One for Android 2.21.5-cx1.2
+
+- Fixes from a second code review: link previews, reaction notifications, chat backgrounds and voice messages.
+
+### 26.11.2026
+
+#### Chatrix.One for Android 2.21.5-cx1.1
+
+- Based on Conversations 2.21.5, after a full security review of the app, its build and its release chain;
+- Link previews only load `https` pages on public addresses, with size and time limits;
+- Chats with admin@chatrix.one are encrypted with **OMEMO** by default;
+- Voice messages no longer crash the app on Android 6 and 7.
+
+### 20.11.2026
+
+#### Chatrix.One for Android 2.21.4-cx1.1
+
+- Based on Conversations 2.21.4: better **OAuth** login and a fix for the "always trust" certificate choice not being kept;
+- Bulgarian: "криптиране / декриптиране" instead of "шифроване / дешифроване".
+
 ### 19.11.2026
 
 #### Chatrix.One for Android 2.21.3-cx1.2

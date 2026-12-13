@@ -23,13 +23,16 @@ icon: material/android
 ## Privacy
 
 Link previews
-:   Only for links in your own messages and in messages from people in your contact list (also in group chats), never when Tor is on. Each link is loaded once and kept on the phone. The website of the link sees your IP address, as when you open the link yourself.
+:   Only for links in your own messages and in messages from people in your contact list (also in group chats), never when Tor is on. Only `https` pages on public addresses are loaded, with size and time limits, and the previews take at most 30 MB on the phone. Each link is loaded once and kept on the phone. The website of the link sees your IP address, as when you open the link yourself.
 
 Crash reports
 :   Only sent when you choose to.
 
+Chats with the admin
+:   Chats with admin@chatrix.one are encrypted (**OMEMO**) by default. Crash reports you choose to send stay unencrypted.
+
 Update check
-:   Versions installed by hand from GitHub can check once a day for a new version and show a notification. The check sends no identifiers and can be turned off. It is off when Tor is on, and off when installed through Obtainium, because Obtainium handles updates itself.
+:   Versions installed by hand from GitHub can check once a day for a new version and show a notification. The check sends no identifiers, reads at most 4 KB, only ever shows a version number and can be turned off. It is off when Tor is on, and off when installed through Obtainium, because Obtainium handles updates itself.
 
 ## Install
 

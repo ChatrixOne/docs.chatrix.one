@@ -37,7 +37,7 @@ Hello and welcome to **Chatrix.One**! A Bulgarian **XMPP** server for free, end-
 - [x] **DOES NOT** serve to you advertisements, banners and offers;
 - [x] **DOES NOT** require consent and acceptance of insane policy[^3];
 - [x] Uses **Ejabberd**, an [open source](https://en.wikipedia.org/wiki/Open_source) platform[^4];
-- [x] **100%** compatibility with the available XEPs;
+- [x] **100%** compatibility on [XMPP Providers](https://providers.xmpp.net/provider/chatrix.one/);
 - [x] **Decentralized** architecture;
 - [x] Server located in **Switzerland** - accessible from all over the world;
 - [x] Powered by **100%** renewable energy!

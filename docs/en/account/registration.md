@@ -36,7 +36,7 @@ To test the security of your password, online tools such as [**How Secure Is My 
 
 !!! info "Information"
 
-     After successful registration, you will receive a system message welcoming you to the **Chatrix.One** server. In cases where there is a suspicion that the account is of the **Bot** type, you will receive a new system message prompting you to answer a question. This is done to protect the service.
+     After registration, the Bot sends you a system message that welcomes you to **Chatrix.One** and asks you to reply with a word. This checks that you are a person and not a spam bot. Until you reply, your account is limited: no group chats on this server, no file sharing and lower speed. Send the reply unencrypted, see [Why can't I reply to the Bot?](/en/faq#why-cant-i-reply-to-the-bot)
 
 If you already have an account, the next step is to install the [required software (client)](/en/clients) for communication.
 

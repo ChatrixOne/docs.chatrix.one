@@ -9,9 +9,10 @@ As an operator of service representing an alternative to the available methods o
 
 ## Things to keep in mind
 
-- **IP** addresses of users are **not** recorded by default. Exceptions are cases when an attempt to illegally access the system is detected. In such situations, the **IP** address is recorded to prevent attacks against the respective profile or profiles;
+- The server does **not** keep a log of the **IP** addresses you connect from. Exceptions: when an attempt to illegally access the system is detected, the **IP** address is recorded to prevent attacks against the respective profile or profiles; and the **IP** address of a new account's first login is kept for 30 days, to deal with spam and abuse;
+- To deal with spam and abuse, the administrator can see an account's metadata: when it was created, the **IP** addresses it connects from, its contacts, and how many messages it sent and received, and to how many people. **Never** what the messages say;
 - The page [chatrix.one/join](https://chatrix.one/join) uses **hCaptcha** to tell people from bots. For this check, hCaptcha (Intuition Machines, Inc.) receives your **IP** address and data about your browser; see the [hCaptcha privacy policy](https://www.hcaptcha.com/privacy);
-- The **IP** address of a new registration is checked in [AbuseIPDB](https://www.abuseipdb.com/), to stop registrations from abusive addresses and data centers;
+- The **IP** address of a new registration is checked in [AbuseIPDB](https://www.abuseipdb.com/), a public database of addresses used for spam and attacks, to stop registrations from abusive addresses and data centers. Only the administrator sees the result;
 - Personal data is **not** required for registration. This unfortunately complicates proving account ownership in cases where the password needs to be reset or changed by an administrator;
 
 !!! tip "Tip"
@@ -35,6 +36,7 @@ As an operator of service representing an alternative to the available methods o
 ## View stored data
 
 - **IP** address of newly registered customer - for one hour in order to limit the number of registrations;
+- **IP** address of a new account's first login - 30 days, to deal with spam and abuse;
 - **IP** addresses of incorrect access attempts - up to six hours;
 - Message history - four weeks, but you can disable from your application (software) settings. For more information, see [How do I turn off message archiving?](/en/faq#how-do-i-turn-off-message-archiving);
 - Time of the last login to the system (to detect inactive users);
@@ -68,4 +70,4 @@ To obtain information about the data processed and stored by other **XMPP** serv
 
 ## GDPR Compliance
 
-As a user of the XMPP service offered by **Chatrix.One**, you own your data and can delete your account at any time. This is possible through most modern XMPP clients. Upon your request, I will do my best to remove the data associated with the user profile, as far as this is in accordance with GDPR standards.
+As a user of the XMPP service offered by **Chatrix.One**, you own your data and can delete your account at any time. This is possible through most modern XMPP clients. You can ask an administrator for a copy of your data: your contacts, profile and the messages the server keeps. You get a download link in your chat app, valid for one day. Upon your request, I will do my best to remove the data associated with the user profile, as far as this is in accordance with GDPR standards.

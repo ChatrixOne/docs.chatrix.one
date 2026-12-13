@@ -387,11 +387,11 @@ No, but if you contact me I can create one. This way, there will be no need to i
 
 === ":fontawesome-brands-android: Android"
 
-    You are probably using a phone without **Google Play Services**.
+    Battery saving probably stops the app's connection in the background. **Chatrix.One** does not use Google push: the app keeps its own connection to the server, so Android has to let it run in the background.
 
     !!! success "Solution"
 
-        Set the app to run in the foreground.
+        Turn off battery optimization for the app. **Chatrix.One** and **Conversations** warn you themselves with **Battery optimizations enabled**: tap **Disable** (or **Next** in the dialog) and allow the app to run in the background. Some phones have their own extra battery settings; allow the app there too (see [Don't kill my app!](https://dontkillmyapp.com/)).
 
 === ":fontawesome-brands-apple: iOS"
 
@@ -451,7 +451,7 @@ Also check that registration is open: [Account Registrations](/en/status#account
 
 ## Why can't I reply to the Bot?
 
-After registration, the Bot may send you a question to check that you are a person (the **Bot or Not** test). The Bot cannot read encrypted messages. If **OMEMO** is on in the chat with it, your answer arrives as unreadable text and the Bot cannot check it. Turn off encryption in this chat only and send your unencrypted answer again:
+After registration, the Bot sends you a question to check that you are a person (the **Bot or Not** test): reply with the word it gives you. Until you reply, your account is limited: no group chats on this server, no file sharing and lower speed. The Bot cannot read encrypted messages. If **OMEMO** is on in the chat with it, your answer arrives as unreadable text and the Bot cannot check it. Turn off encryption in this chat only and send your unencrypted answer again:
 
 - **Chatrix.One** and **Conversations**: tap the lock :material-lock: at the top of the chat and choose **Clear text**;
 - **Gajim**: click the lock next to the message field and turn encryption off.
@@ -460,7 +460,7 @@ The change applies only to the chat with the Bot. All your other chats stay encr
 
 !!! warning "Caution"
 
-     An account that has not answered the **Bot or Not** test is marked for deletion. See [Terms](/en/terms#additional).
+     If there is no reply within 24 hours, the account is suspended, and deleted 7 days after that. Suspended by mistake? [Contact an administrator](/en/about#contacts) within those 7 days and the account will be restored. See also [Terms](/en/terms#additional).
 
 
 ## Why do I get an invalid **SSL/TLS** certificate message?
@@ -487,7 +487,9 @@ If you do not want the messages to be stored for the specified period, you have 
 
 - **Gajim**
 
-`Avatar Picture` → `Privacy` → `Keep Chat History` → `Until Gajim is Closed`
+`Avatar Picture` → `Settings` → `Archiving` → `Preferences` → `No Messages`
+
+The account must be online. **Keep Chat History** under **Privacy** only sets how long Gajim keeps the history on your computer; it does not change the archive on the server.
 
 For other clients, the procedure is similar.
 
@@ -499,7 +501,9 @@ Detailed information can be found in the [Privacy](/en/privacy#view-stored-data)
 
 ## What data is transferred to enable **Push Notifications**?
 
-You can read a detailed description on the **Github** application page [Conversations](https://codeberg.org/iNPUTmice/p2).
+**Chatrix.One** for Android does not use push notifications: the app keeps its own connection to the server, so nothing goes through Google.
+
+**Conversations** from Google Play and **Monal** on iOS use push. While the app is asleep, the server sends a short "wake up" signal to the app's push service, which passes it on through Google or Apple. The signal contains **no** message text and **no** sender, only a placeholder ("New message"). The app then wakes up, connects to the server and fetches the messages itself. How this works for **Conversations** is described on the [p2 project page](https://codeberg.org/iNPUTmice/p2) (Codeberg).
 
 
 ## Are the photos I upload encrypted?
@@ -509,7 +513,7 @@ Yes, but only if you have enabled end-to-end encryption, for example **OMEMO**.
 
 ## What would a photo that is stored on the server in encrypted form look like?
 
-If it is downloaded from the server and an attempt is made to view it on a computer or other device, all you will see is a pure black screen.
+It does not look like a picture at all. If it is downloaded from the server, it cannot be opened on a computer or any other device: without the key, which only the apps in the chat have, the file is just unreadable random data.
 
 
 ## Once you have access to the server, can you decrypt users' messages and files?
@@ -748,11 +752,13 @@ Chatrix.One is built entirely on open source software.
 |:-----------|:-----|
 | [XMPP](https://xmpp.org/) | Open messaging protocol — the foundation of the service |
 | [Ejabberd](https://github.com/processone/ejabberd) | XMPP server platform |
-| [Ubuntu](https://ubuntu.com/) / [Debian](https://www.debian.org/) | Server operating systems |
+| [Ubuntu](https://ubuntu.com/) / [Debian](https://www.debian.org/) | Operating systems: Ubuntu on the XMPP server, Debian on the backup server |
+| [PostgreSQL](https://www.postgresql.org/) | Database |
+| [Converse.js](https://conversejs.org/) | Web chat |
 | [NGINX](https://nginx.org/) | Web server and reverse proxy |
 | [OpenSSL](https://www.openssl.org/) | TLS encryption library |
 | [Ansible](https://www.ansible.com/) | Infrastructure automation |
-| [Docker](https://www.docker.com/) | Container runtime |
+| [Docker](https://www.docker.com/) | Container runtime (status page) |
 | [Git](https://git-scm.com/) | Version control |
 
 

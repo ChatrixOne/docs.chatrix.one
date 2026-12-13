@@ -43,15 +43,15 @@ Your account will be marked for deletion if any of the following events occur:
 
 !!! info "Information"
 
-     In the event that your profile is marked for deletion, you will receive a system message warning you of the upcoming event. For an account that has not been used for 180 days, the warning comes 30 days before the deletion, and logging in is enough to keep the account. In the other cases, you will be given an opportunity to take action within 24 hours, if you wish to have the deletion canceled.
+     In the event that your profile is marked for deletion, you will receive a system message warning you of the upcoming event. For an account that has not been used for 180 days, the warning comes 30 days before the deletion, and logging in is enough to keep the account. If you do not answer the **Bot or Not** test within 24 hours, the account is suspended and deleted 7 days later; within those 7 days, an administrator can restore it on request. In the other cases, you will be given an opportunity to take action within 24 hours, if you wish to have the deletion canceled.
 
 !!! danger "Warning!"
 
      The action of automated profile deletion is **irreversible**! There is no undo mechanism. The only thing you can do is create a new registration and start over.
 
-## Automatic Profile Deletion
+## Registrations from data centers, VPN and Tor
 
-Profiles registered from IP addresses that, according to [AbuseIPDB](https://www.abuseipdb.com/), have a high abuse score (Abuse Confidence Score) or belong to data centers will be deleted automatically without prior notice.
+The IP address of every new account is checked in [AbuseIPDB](https://www.abuseipdb.com/). Creating an account from a data center, hosting, **VPN** or **Tor** address is against the rules, because almost all spam bots sign up that way. Such an account gets a warning from the Bot and may be suspended. If you are a real person, [contact an administrator](/en/about#contacts) and say why you signed up this way, for example that you use a **VPN** for privacy. Accounts from addresses with a high abuse score (**Abuse Confidence Score**) may also be suspended.
 
 ## Reporting a violation
 
