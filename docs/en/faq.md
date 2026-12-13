@@ -449,6 +449,20 @@ Registration on **Chatrix.One** works only with an invite. To get one, open [cha
 Also check that registration is open: [Account Registrations](/en/status#account-registrations) on the Status page must show ++"OPEN"++. In all other cases, try again later. All ways to register are described in [Registration](/en/account/registration#ways-to-register-an-account).
 
 
+## Why can't I reply to the Bot?
+
+After registration, the Bot may send you a question to check that you are a person (the **Bot or Not** test). The Bot cannot read encrypted messages. If **OMEMO** is on in the chat with it, your answer arrives as unreadable text and the Bot cannot check it. Turn off encryption in this chat only and send your unencrypted answer again:
+
+- **Chatrix.One** and **Conversations**: tap the lock :material-lock: at the top of the chat and choose **Clear text**;
+- **Gajim**: click the lock next to the message field and turn encryption off.
+
+The change applies only to the chat with the Bot. All your other chats stay encrypted.
+
+!!! warning "Caution"
+
+     An account that has not answered the **Bot or Not** test is marked for deletion. See [Terms](/en/terms#additional).
+
+
 ## Why do I get an invalid **SSL/TLS** certificate message?
 
 You are probably using a device with an outdated operating system (**Android** 6 or 7). You can manually accept the certificate.
