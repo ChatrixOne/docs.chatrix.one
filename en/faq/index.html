@@ -2094,10 +2094,10 @@ In the newer versions of the client software, the following indications are avai
 <div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M420.55 301.93a24 24 0 1 1 24-24 24 24 0 0 1-24 24m-265.1 0a24 24 0 1 1 24-24 24 24 0 0 1-24 24m273.7-144.48 47.94-83a10 10 0 1 0-17.27-10l-48.54 84.07a301.25 301.25 0 0 0-246.56 0l-48.54-84.07a10 10 0 1 0-17.27 10l47.94 83C64.53 202.22 8.24 285.55 0 384h576c-8.24-98.45-64.54-181.78-146.85-226.55"/></svg></span> Android</label><label for="__tabbed_2_2"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9m-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3"/></svg></span> iOS</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<p>You are probably using a phone without <strong>Google Play Services</strong>.</p>
+<p>Battery saving probably stops the app's connection in the background. <strong>Chatrix.One</strong> does not use Google push: the app keeps its own connection to the server, so Android has to let it run in the background.</p>
 <div class="admonition success">
 <p class="admonition-title">Solution</p>
-<p>Set the app to run in the foreground.</p>
+<p>Turn off battery optimization for the app. <strong>Chatrix.One</strong> and <strong>Conversations</strong> warn you themselves with <strong>Battery optimizations enabled</strong>: tap <strong>Disable</strong> (or <strong>Next</strong> in the dialog) and allow the app to run in the background. Some phones have their own extra battery settings; allow the app there too (see <a href="https://dontkillmyapp.com/">Don't kill my app!</a>).</p>
 </div>
 </div>
 <div class="tabbed-block">
@@ -2162,7 +2162,7 @@ In the newer versions of the client software, the following indications are avai
 </ul>
 <p>Also check that registration is open: <a href="/en/status#account-registrations">Account Registrations</a> on the Status page must show <span class="keys"><kbd>OPEN</kbd></span>. In all other cases, try again later. All ways to register are described in <a href="/en/account/registration#ways-to-register-an-account">Registration</a>.</p>
 <h2 id="why-cant-i-reply-to-the-bot">Why can't I reply to the <abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr>?<a class="headerlink" href="#why-cant-i-reply-to-the-bot" title="Permanent link">&para;</a></h2>
-<p>After registration, the <abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> may send you a question to check that you are a person (the <strong><abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> or Not</strong> test). The <abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> cannot read encrypted messages. If <strong><abbr title="Multi-End Message and Object Encryption">OMEMO</abbr></strong> is on in the chat with it, your answer arrives as unreadable text and the <abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> cannot check it. Turn off encryption in this chat only and send your unencrypted answer again:</p>
+<p>After registration, the <abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> sends you a question to check that you are a person (the <strong><abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> or Not</strong> test): reply with the word it gives you. Until you reply, your account is limited: no group chats on this server, no file sharing and lower speed. The <abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> cannot read encrypted messages. If <strong><abbr title="Multi-End Message and Object Encryption">OMEMO</abbr></strong> is on in the chat with it, your answer arrives as unreadable text and the <abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> cannot check it. Turn off encryption in this chat only and send your unencrypted answer again:</p>
 <ul>
 <li><strong>Chatrix.One</strong> and <strong>Conversations</strong>: tap the lock <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 17a2 2 0 0 0 2-2 2 2 0 0 0-2-2 2 2 0 0 0-2 2 2 2 0 0 0 2 2m6-9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2h1V6a5 5 0 0 1 5-5 5 5 0 0 1 5 5v2zm-6-5a3 3 0 0 0-3 3v2h6V6a3 3 0 0 0-3-3"/></svg></span> at the top of the chat and choose <strong>Clear text</strong>;</li>
 <li><strong>Gajim</strong>: click the lock next to the message field and turn encryption off.</li>
@@ -2170,7 +2170,7 @@ In the newer versions of the client software, the following indications are avai
 <p>The change applies only to the chat with the <abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr>. All your other chats stay encrypted.</p>
 <div class="admonition warning">
 <p class="admonition-title">Caution</p>
-<p>An account that has not answered the <strong><abbr title="Abbreviation of robot - software application that runs automated tasks (scripts) on the Internet, usually with the intent to imitate human activity, such as messaging, on a large scale">Bot</abbr> or Not</strong> test is marked for deletion. See <a href="/en/terms#additional">Terms</a>.</p>
+<p>If there is no reply within 24 hours, the account is suspended, and deleted 7 days after that. Suspended by mistake? <a href="/en/about#contacts">Contact an administrator</a> within those 7 days and the account will be restored. See also <a href="/en/terms#additional">Terms</a>.</p>
 </div>
 <h2 id="why-do-i-get-an-invalid-ssltls-certificate-message">Why do I get an invalid <strong><abbr title="Secure Sockets Layer">SSL</abbr>/<abbr title="Transport Layer Security">TLS</abbr></strong> certificate message?<a class="headerlink" href="#why-do-i-get-an-invalid-ssltls-certificate-message" title="Permanent link">&para;</a></h2>
 <p>You are probably using a device with an outdated operating system (<strong>Android</strong> 6 or 7). You can manually accept the certificate.</p>
@@ -2189,16 +2189,18 @@ In the newer versions of the client software, the following indications are avai
 <ul>
 <li><strong>Gajim</strong></li>
 </ul>
-<p><code>Avatar Picture</code> → <code>Privacy</code> → <code>Keep Chat History</code> → <code>Until Gajim is Closed</code></p>
+<p><code>Avatar Picture</code> → <code>Settings</code> → <code>Archiving</code> → <code>Preferences</code> → <code>No Messages</code></p>
+<p>The account must be online. <strong>Keep Chat History</strong> under <strong>Privacy</strong> only sets how long Gajim keeps the history on your computer; it does not change the archive on the server.</p>
 <p>For other clients, the procedure is similar.</p>
 <h2 id="what-data-do-you-store-on-the-server">What data do you store on the server?<a class="headerlink" href="#what-data-do-you-store-on-the-server" title="Permanent link">&para;</a></h2>
 <p>Detailed information can be found in the <a href="/en/privacy#view-stored-data">Privacy</a> article.</p>
 <h2 id="what-data-is-transferred-to-enable-push-notifications">What data is transferred to enable <strong>Push Notifications</strong>?<a class="headerlink" href="#what-data-is-transferred-to-enable-push-notifications" title="Permanent link">&para;</a></h2>
-<p>You can read a detailed description on the <strong>Github</strong> application page <a href="https://codeberg.org/iNPUTmice/p2">Conversations</a>.</p>
+<p><strong>Chatrix.One</strong> for Android does not use push notifications: the app keeps its own connection to the server, so nothing goes through Google.</p>
+<p><strong>Conversations</strong> from Google Play and <strong>Monal</strong> on iOS use push. While the app is asleep, the server sends a short "wake up" signal to the app's push service, which passes it on through Google or Apple. The signal contains <strong>no</strong> message text and <strong>no</strong> sender, only a placeholder ("New message"). The app then wakes up, connects to the server and fetches the messages itself. How this works for <strong>Conversations</strong> is described on the <a href="https://codeberg.org/iNPUTmice/p2">p2 project page</a> (Codeberg).</p>
 <h2 id="are-the-photos-i-upload-encrypted">Are the photos I upload encrypted?<a class="headerlink" href="#are-the-photos-i-upload-encrypted" title="Permanent link">&para;</a></h2>
 <p>Yes, but only if you have enabled end-to-end encryption, for example <strong><abbr title="Multi-End Message and Object Encryption">OMEMO</abbr></strong>.</p>
 <h2 id="what-would-a-photo-that-is-stored-on-the-server-in-encrypted-form-look-like">What would a photo that is stored on the server in encrypted form look like?<a class="headerlink" href="#what-would-a-photo-that-is-stored-on-the-server-in-encrypted-form-look-like" title="Permanent link">&para;</a></h2>
-<p>If it is downloaded from the server and an attempt is made to view it on a computer or other device, all you will see is a pure black screen.</p>
+<p>It does not look like a picture at all. If it is downloaded from the server, it cannot be opened on a computer or any other device: without the key, which only the apps in the chat have, the file is just unreadable random data.</p>
 <h2 id="once-you-have-access-to-the-server-can-you-decrypt-users-messages-and-files">Once you have access to the server, can you decrypt users' messages and files?<a class="headerlink" href="#once-you-have-access-to-the-server-can-you-decrypt-users-messages-and-files" title="Permanent link">&para;</a></h2>
 <p>Administrator access alone is not sufficient to decrypt communication and files stored on the server. The keys with which the encryption was performed are also needed, and they are stored on the users' devices. Therefore, I am unable to access the communication in readable form.</p>
 <div class="admonition info">
@@ -2413,7 +2415,15 @@ In the newer versions of the client software, the following indications are avai
 </tr>
 <tr>
 <td style="text-align: left;"><a href="https://ubuntu.com/">Ubuntu</a> / <a href="https://www.debian.org/">Debian</a></td>
-<td style="text-align: left;">Server operating systems</td>
+<td style="text-align: left;">Operating systems: Ubuntu on the <abbr title="Extensible Messaging and Presence Protocol">XMPP</abbr> server, Debian on the backup server</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://www.postgresql.org/">PostgreSQL</a></td>
+<td style="text-align: left;">Database</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="https://conversejs.org/">Converse.js</a></td>
+<td style="text-align: left;">Web chat</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="https://nginx.org/">NGINX</a></td>
@@ -2429,7 +2439,7 @@ In the newer versions of the client software, the following indications are avai
 </tr>
 <tr>
 <td style="text-align: left;"><a href="https://www.docker.com/">Docker</a></td>
-<td style="text-align: left;">Container runtime</td>
+<td style="text-align: left;">Container runtime (status page)</td>
 </tr>
 <tr>
 <td style="text-align: left;"><a href="https://git-scm.com/">Git</a></td>

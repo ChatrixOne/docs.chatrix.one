@@ -910,11 +910,13 @@
 <h2 id="privacy">Privacy<a class="headerlink" href="#privacy" title="Permanent link">&para;</a></h2>
 <dl>
 <dt>Link previews</dt>
-<dd>Only for links in your own messages and in messages from people in your contact list (also in group chats), never when Tor is on. Each link is loaded once and kept on the phone. The website of the link sees your <abbr title="Internet Protocol">IP</abbr> address, as when you open the link yourself.</dd>
+<dd>Only for links in your own messages and in messages from people in your contact list (also in group chats), never when Tor is on. Only <code>https</code> pages on public addresses are loaded, with size and time limits, and the previews take at most 30 MB on the phone. Each link is loaded once and kept on the phone. The website of the link sees your <abbr title="Internet Protocol">IP</abbr> address, as when you open the link yourself.</dd>
 <dt>Crash reports</dt>
 <dd>Only sent when you choose to.</dd>
+<dt>Chats with the admin</dt>
+<dd>Chats with admin@chatrix.one are encrypted (<strong><abbr title="Multi-End Message and Object Encryption">OMEMO</abbr></strong>) by default. Crash reports you choose to send stay unencrypted.</dd>
 <dt>Update check</dt>
-<dd>Versions installed by hand from GitHub can check once a day for a new version and show a notification. The check sends no identifiers and can be turned off. It is off when Tor is on, and off when installed through Obtainium, because Obtainium handles updates itself.</dd>
+<dd>Versions installed by hand from GitHub can check once a day for a new version and show a notification. The check sends no identifiers, reads at most 4 KB, only ever shows a version number and can be turned off. It is off when Tor is on, and off when installed through Obtainium, because Obtainium handles updates itself.</dd>
 </dl>
 <h2 id="install">Install<a class="headerlink" href="#install" title="Permanent link">&para;</a></h2>
 <p>Install Chatrix.One with Obtainium: see <a href="../obtainium/">Chatrix.One with Obtainium</a>. Obtainium also tells you when a new version is out.</p>
