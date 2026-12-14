@@ -324,12 +324,23 @@ In short, it's a way to trust a device owned by the person you're communicating 
 
 ## Will I know if the other side got the message?
 
-Yes, if the user is among your trusted contacts. A :material-check: symbol will appear below the message.
-In the newer versions of the client software, the following indications are available:
+Yes. In **Chatrix.One** and **Conversations**, a symbol appears under every message you send:
 
-- :material-check: - The message was successfully sent by the sender's server;
-- :material-check-all: - The message was successfully received by the recipient's server or **MUC**;
-- :material-check-all:{ .green} - The message was successfully received by the recipient and has been read.
+- :material-dots-horizontal: - The message is waiting to be sent (no connection);
+- :material-check: - Your server has received the message;
+- :material-check-all: - The message has reached your contact's device. In a group: the group has received it;
+- :material-check-all:{ .green} - Your contact has read the message (**Chatrix.One**).
+
+When your contact opens the chat, a line *"Ivan has read up to this point"* also appears under the last message they have read. In **Conversations** the checks do not turn green: only this line shows.
+
+!!! info "Information"
+
+    Your contact's app reports that the message was read only if:
+
+    - you are in their contact list;
+    - **Read receipts** is on in their settings (it is on by default).
+
+    Other apps, such as **Gajim** or **Monal**, may show this differently.
 
 
 ## Will I be able to correct wrongly sent messages?
