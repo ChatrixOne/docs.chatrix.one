@@ -2054,13 +2054,23 @@ You can also delete your account using the online form <a href="/en/account/dele
 <h2 id="what-does-blind-trust-mean">What does <strong>Blind Trust</strong> mean?<a class="headerlink" href="#what-does-blind-trust-mean" title="Permanent link">&para;</a></h2>
 <p>In short, it's a way to trust a device owned by the person you're communicating with, without being 100% sure that it's really them on the other end. The most secure way to trust is by scanning the <strong><abbr title="Quick-Response code">QR</abbr></strong> code from the screen of a device owned by your correspondent. It is enough to scan only one of the devices. You'll notice that the more devices you own, the more complex the <strong><abbr title="Quick-Response code">QR</abbr></strong> code becomes. This is because it contains the IDs of all the devices on your account. Detailed information can be found in the publication <strong>Blind Trust Before Verification</strong> by <strong>Daniel Gultsch</strong>.</p>
 <h2 id="will-i-know-if-the-other-side-got-the-message">Will I know if the other side got the message?<a class="headerlink" href="#will-i-know-if-the-other-side-got-the-message" title="Permanent link">&para;</a></h2>
-<p>Yes, if the user is among your trusted contacts. A <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 7 9 19l-5.5-5.5 1.41-1.41L9 16.17 19.59 5.59z"/></svg></span> symbol will appear below the message.
-In the newer versions of the client software, the following indications are available:</p>
+<p>Yes. In <strong>Chatrix.One</strong> and <strong>Conversations</strong>, a symbol appears under every message you send:</p>
 <ul>
-<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 7 9 19l-5.5-5.5 1.41-1.41L9 16.17 19.59 5.59z"/></svg></span> - The message was successfully sent by the sender's server;</li>
-<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M.41 13.41 6 19l1.41-1.42L1.83 12m20.41-6.42L11.66 16.17 7.5 12l-1.43 1.41L11.66 19l12-12M18 7l-1.41-1.42-6.35 6.35 1.42 1.41z"/></svg></span> - The message was successfully received by the recipient's server or <strong><abbr title="XEP-0045: Multi-User Chat">MUC</abbr></strong>;</li>
-<li><span class="twemoji green"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M.41 13.41 6 19l1.41-1.42L1.83 12m20.41-6.42L11.66 16.17 7.5 12l-1.43 1.41L11.66 19l12-12M18 7l-1.41-1.42-6.35 6.35 1.42 1.41z"/></svg></span> - The message was successfully received by the recipient and has been read.</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16 12a2 2 0 0 1 2-2 2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2m-6 0a2 2 0 0 1 2-2 2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2m-6 0a2 2 0 0 1 2-2 2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2"/></svg></span> - The message is waiting to be sent (no connection);</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 7 9 19l-5.5-5.5 1.41-1.41L9 16.17 19.59 5.59z"/></svg></span> - Your server has received the message;</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M.41 13.41 6 19l1.41-1.42L1.83 12m20.41-6.42L11.66 16.17 7.5 12l-1.43 1.41L11.66 19l12-12M18 7l-1.41-1.42-6.35 6.35 1.42 1.41z"/></svg></span> - The message has reached your contact's device. In a group: the group has received it;</li>
+<li><span class="twemoji green"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M.41 13.41 6 19l1.41-1.42L1.83 12m20.41-6.42L11.66 16.17 7.5 12l-1.43 1.41L11.66 19l12-12M18 7l-1.41-1.42-6.35 6.35 1.42 1.41z"/></svg></span> - Your contact has read the message (<strong>Chatrix.One</strong>).</li>
 </ul>
+<p>When your contact opens the chat, a line <em>"Ivan has read up to this point"</em> also appears under the last message they have read. In <strong>Conversations</strong> the checks do not turn green: only this line shows.</p>
+<div class="admonition info">
+<p class="admonition-title">Information</p>
+<p>Your contact's app reports that the message was read only if:</p>
+<ul>
+<li>you are in their contact list;</li>
+<li><strong>Read receipts</strong> is on in their settings (it is on by default).</li>
+</ul>
+<p>Other apps, such as <strong>Gajim</strong> or <strong>Monal</strong>, may show this differently.</p>
+</div>
 <h2 id="will-i-be-able-to-correct-wrongly-sent-messages">Will I be able to correct wrongly sent messages?<a class="headerlink" href="#will-i-be-able-to-correct-wrongly-sent-messages" title="Permanent link">&para;</a></h2>
 <p>Yes, you will be able to correct the last message sent, which will be reflected by the appearance of a <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg></span> symbol next to the date and time of the relevant message.</p>
 <h2 id="will-i-see-if-the-other-party-is-writing-to-me-right-now">Will I see if the other party is writing to me right now?<a class="headerlink" href="#will-i-see-if-the-other-party-is-writing-to-me-right-now" title="Permanent link">&para;</a></h2>
