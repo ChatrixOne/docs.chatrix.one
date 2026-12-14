@@ -1465,3 +1465,12 @@ code, kbd, pre, .md-typeset code, .md-typeset pre {
 /* Home page: button to the website, under the welcome text */
 .md-typeset .cx-home-cta { text-align: center; margin: 1.2rem 0 0.4rem; }
 .md-typeset .cx-home-cta p { margin: 0; }
+
+/* About page: the opening sentences, centered in italics, at body-text size */
+.md-typeset p.cx-about-lead {
+  text-align: center;
+  font-style: italic;
+  letter-spacing: -0.015em;
+  color: #0f1824;
+}
+[data-md-color-scheme="slate"] .md-typeset p.cx-about-lead { color: #f1f5f9; }

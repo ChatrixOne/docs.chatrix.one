@@ -1,16 +1,19 @@
 # About
 
 
-For me, *Linux system administration* started as a hobby. Years later, my work turned out to be my favorite hobby! Over the years, the XMPP service, offered for free by **Chatrix.One**, has migrated many times through different software and hardware. The goal has always been minimal power consumption and maximum communication stability.
+Hi! For me, *Linux system administration* started as a hobby. Years later, my work turned out to be my favorite hobby!
+{ .cx-about-lead }
+
+Over the years, the XMPP service, offered for free by **Chatrix.One**, has migrated many times through different software and hardware. The goal has always been minimal power consumption and maximum communication stability.
 
 | Year | Event | Hardware | Platform |
-|:--------------|:-----------------|:------------ ------------|:----------|
-|2015 | Beginning | Raspberry Pi 3 | Prosody |
-|2016 | First upgrade | Odroid C2 | Prosody |
-|2018 | Second Upgrade | Intel NUC 7P | Prosody |
+|:-----|:------|:---------|:---------|
+|2022 | Fifth upgrade | Oracle Cloud | Ejabberd |
+|2020 | Fourth upgrade | Supermicro E301-9D-8CN4 | Prosody |
 |2019 | Third upgrade | Asus VIVO UN68U | Prosody |
-|2020 | Fourth Upgrade | Supermicro E301-9D-8CN4 | Prosody |
-|2022 | Fifth Upgrade | Oracle Cloud | Ejabberd |
+|2018 | Second upgrade | Intel NUC 7P | Prosody |
+|2016 | First upgrade | Odroid C2 | Prosody |
+|2015 | Beginning | Raspberry Pi 3 | Prosody |
 
 In the period 2015 - 2018, due to hardware limitations, the service was used as a test platform only in a local network. Another reason is the lack at that time of mature and full-fledged software for implementing **XMPP** communication.
 
