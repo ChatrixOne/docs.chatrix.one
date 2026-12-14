@@ -104,15 +104,24 @@ Ping is the average of the last 24 hours. Charts and the incident history are on
 
 ## Update history
 
+### 14.12.2026
+
+#### Chatrix.One for Android [2.21.5-cx1.3](https://github.com/ChatrixOne/Chatrix.One-android/releases/tag/2.21.5-cx1.3)
+
+- Read messages: the double check turns bold green when your contact has read the message;
+- Light theme: your own messages are on a light mint background with dark text;
+- Incoming calls: a green ring pulses around the caller's picture; on Android 14 and newer, the app asks once to allow full-screen calls;
+- Fixes: a swipe always acts on the message it started on; after a network error, link previews wait before the next try and load nothing while offline.
+
 ### 27.11.2026
 
-#### Chatrix.One for Android 2.21.5-cx1.2
+#### Chatrix.One for Android [2.21.5-cx1.2](https://github.com/ChatrixOne/Chatrix.One-android/releases/tag/2.21.5-cx1.2)
 
 - Fixes from a second code review: link previews, reaction notifications, chat backgrounds and voice messages.
 
 ### 26.11.2026
 
-#### Chatrix.One for Android 2.21.5-cx1.1
+#### Chatrix.One for Android [2.21.5-cx1.1](https://github.com/ChatrixOne/Chatrix.One-android/releases/tag/2.21.5-cx1.1)
 
 - Based on Conversations 2.21.5, after a full security review of the app, its build and its release chain;
 - Link previews only load `https` pages on public addresses, with size and time limits;
@@ -121,21 +130,21 @@ Ping is the average of the last 24 hours. Charts and the incident history are on
 
 ### 20.11.2026
 
-#### Chatrix.One for Android 2.21.4-cx1.1
+#### Chatrix.One for Android [2.21.4-cx1.1](https://github.com/ChatrixOne/Chatrix.One-android/releases/tag/2.21.4-cx1.1)
 
 - Based on Conversations 2.21.4: better **OAuth** login and a fix for the "always trust" certificate choice not being kept;
 - Bulgarian: "криптиране / декриптиране" instead of "шифроване / дешифроване".
 
 ### 19.11.2026
 
-#### Chatrix.One for Android 2.21.3-cx1.2
+#### Chatrix.One for Android [2.21.3-cx1.2](https://github.com/ChatrixOne/Chatrix.One-android/releases/tag/2.21.3-cx1.2)
 
 - The whole app is now translated into Bulgarian (Settings, chats, calls, menus);
 - The main Settings sections are now translated in 20 more languages.
 
 ### 03.11.2026
 
-#### Chatrix.One for Android
+#### Chatrix.One for Android [2.21.0-cx1-2](https://github.com/ChatrixOne/Chatrix.One-android/releases/tag/2.21.0-cx1-2)
 
 - First release of our own Android app, based on [Conversations](https://codeberg.org/iNPUTmice/Conversations) and open source;
 - Quick gestures, a long-press menu with reactions and the full emoji picker, Chatrix.One colours and icons, a welcome screen with a Chatrix.One sign-up link;
@@ -143,10 +152,9 @@ Ping is the average of the last 24 hours. Charts and the incident history are on
 
 ### 24.10.2026
 
-#### Server Moved to Ubuntu 24.04 LTS
+#### Server Operating System Upgraded to Ubuntu 24.04 LTS
 
-- The server was reinstalled on **Ubuntu 24.04 LTS** with an automated, tested setup;
-- All accounts, contacts, message history, group chats and files were carried over.
+After several months of testing, the service was migrated automatically to the new version of the operating system. All accounts, contacts, message history, group chats and files were carried over successfully. The service was unavailable for about 50 minutes due to the huge volume of user files that had to be copied to the new disk. The operation was completed successfully!
 
 ### 04.10.2026
 
