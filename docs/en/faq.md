@@ -587,6 +587,8 @@ To donate anonymously, you can transfer funds to our Monero wallet:
 
 You can also find the number as a QR code at the bottom of this site.
 
+If you would like the extra space for sponsors, send us an XMPP message from your account to admin@chatrix.one after the donation. This way we learn only your username, not who you are.
+
 ## Why do you even offer such a service?
 
 Because I have the desire, opportunity and time, but above all it gives me great pleasure and last but not least - I like to control my own data whenever possible.
