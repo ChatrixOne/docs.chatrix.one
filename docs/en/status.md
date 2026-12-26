@@ -104,6 +104,17 @@ Ping is the average of the last 24 hours. Charts and the incident history are on
 
 ## Update history
 
+### 26.12.2026
+
+#### Refreshed Blog Design
+
+The [blog](https://blog.chatrix.one/en/) has a refreshed look and is easier to browse:
+
+- New pictures for most articles;
+- Contents in the longer articles, clickable tags and suggestions for further reading at the end;
+- Articles show their reading time and the date of the last update;
+- Better contrast, so the text is easier to read in both the light and the dark theme.
+
 ### 14.12.2026
 
 #### Chatrix.One for Android [2.21.5-cx1.3](https://github.com/ChatrixOne/Chatrix.One-android/releases/tag/2.21.5-cx1.3)
