@@ -66,7 +66,7 @@ Ping is the average of the last 24 hours. Charts and the incident history are on
 | Disk Space       | 64GB (Encrypted)               |
 | File System      | ext4                           |
 | Operating System | Ubuntu 24.04 (Noble Numbat)    |
-| Ejabberd version | 26.09                          |
+| Ejabberd version | 26.12                          |
 | Backup           | Daily                          |
 | Location         | Switzerland                    |
 | Powered with     | 100% Renewable energy          |
@@ -105,6 +105,13 @@ Ping is the average of the last 24 hours. Charts and the incident history are on
 ## Update history
 
 ### 26.12.2026
+
+#### Update Ejabberd to version [26.12](https://github.com/processone/ejabberd/releases/tag/26.12)
+
+- Fixes for 13 security issues, including one that let anyone use up the server's memory through **WebSocket**, and ways to avoid the block after several wrong passwords;
+- Message archive: your contact can no longer delete messages from your archive that you sent to them, and the history of password-protected group chats can only be read by their members;
+- Push notifications: fewer duplicates, and none for your own messages in group chats;
+- Passwords that are too weak are now also refused when you change your password on the website.
 
 #### Refreshed Blog Design
 
