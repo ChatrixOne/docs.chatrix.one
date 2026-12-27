@@ -9,6 +9,8 @@ Client is the application (software) through which we use the service. It is imp
 
 ## Installation
 
+Step-by-step guides with pictures: [How do I install and set up an app?](faq.md#how-do-i-install-and-set-up-an-app)
+
 ### :fontawesome-brands-android: Android
 
 | Client | Free | Open Source | Link |

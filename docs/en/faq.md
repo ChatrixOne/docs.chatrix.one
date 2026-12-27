@@ -83,7 +83,7 @@ flowchart RL
 
 ### More information about the **XMPP** protocol
 
-- [**XMPP** - Communicate freely!](https://blog.chatrix.one/en/posts/xmpp-communication/)
+- [**XMPP** for Beginners: Choose an App and Start Chatting](https://blog.chatrix.one/en/posts/xmpp-communication/)
 - [**XMPP Providers**](https://providers.xmpp.net/about/)
 - [**Wikipedia**](https://en.wikipedia.org/wiki/XMPP)
 
@@ -198,6 +198,19 @@ Detailed information about the clients available for working with **Chatrix.One*
      | Client | Free | Open Source | Link |
      |:-------------|:------------------:|:------------------:|:-------------------------------------------------- ----------:|
      |**Profanity** | :fontawesome-solid-check: | :fontawesome-solid-check: | [Profanity-IM](https://profanity-im.github.io/) |
+
+
+## How do I install and set up an app?
+
+Our blog has step-by-step guides with pictures. They take you from the registration to your first encrypted message:
+
+- **Conversations** (Android) - the best-known **XMPP** app for Android: [Conversations on Android](https://blog.chatrix.one/en/posts/conversations-guide/);
+- **Chatrix.One** (Android) - our own app, built on **Conversations**. For the installation, see [Chatrix.One with Obtainium](clients/obtainium.md), and for what we have added, see [Chatrix.One for Android](https://blog.chatrix.one/en/posts/chatrix-one-android/);
+- **Monal** (iPhone and iPad) - encrypts your messages by default: [Monal on iPhone](https://blog.chatrix.one/en/posts/monal-turorial/);
+- **Dino** (Linux) - a simple app that can also make voice and video calls: [Dino on Linux](https://blog.chatrix.one/en/posts/dino-tutorial/);
+- **Gajim** (Linux and Windows) - you turn on encryption yourself, and the guide shows how: [Gajim on Linux](https://blog.chatrix.one/en/posts/gajim-tutorial/). On **Windows**, install **Gajim** from [Gajim.org](https://gajim.org/download) and continue from Step 2.
+
+Not sure which app to choose? Start with [XMPP for Beginners](https://blog.chatrix.one/en/posts/xmpp-communication/).
 
 
 ## Can I have multiple accounts registered on different servers?

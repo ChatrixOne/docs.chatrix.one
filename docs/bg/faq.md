@@ -83,7 +83,7 @@ flowchart RL
 
 ### Допълнителна информация относно XMPP
 
-- [XMPP - Комуникирай свободно!](https://blog.chatrix.one/posts/XMPP-communication/)
+- [XMPP за начинаещи: как да изберете приложение и да започнете](https://blog.chatrix.one/posts/XMPP-communication/)
 - [**XMPP Providers**](https://providers.xmpp.net/about/)
 - [**Wikipedia**](https://bg.wikipedia.org/wiki/Extensible_Messaging_and_Presence_Protocol)
 
@@ -198,6 +198,19 @@ OMEMO е криптиране от край до край за XMPP. Основ�
     | Клиент       | Безплатен          |  Отворен код       | Линк                                                |
     |:-------------|:------------------:|:------------------:|:---------------------------------------------------:|
     |**Profanity** | :fontawesome-solid-check: | :fontawesome-solid-check: | [**Profanity-IM**](https://profanity-im.github.io/) |
+
+
+## Как да инсталирам и настроя приложение?
+
+В нашия блог ще намерите подробни ръководства със снимки. В тях е описано всичко необходимо, от регистрацията до първото криптирано съобщение:
+
+- **Conversations** (Android) - най-известното **XMPP** приложение за Android: [Conversations за Android](https://blog.chatrix.one/posts/conversations-guide/);
+- **Chatrix.One** (Android) - нашето собствено приложение, изградено върху **Conversations**. Инсталирането е описано в [Chatrix.One с Obtainium](clients/obtainium.md), а добавените от нас функции - в [Chatrix.One за Android](https://blog.chatrix.one/posts/chatrix-one-android/);
+- **Monal** (iPhone и iPad) - криптирането е включено по подразбиране, а надписите са на английски: [Monal за iPhone](https://blog.chatrix.one/posts/monal-turorial/);
+- **Dino** (Linux) - изчистено приложение, с което можете да провеждате и гласови и видео обаждания: [Dino за Linux](https://blog.chatrix.one/posts/dino-tutorial/);
+- **Gajim** (Linux и Windows) - криптирането трябва да включите сами, а как става това, сме показали в ръководството: [Gajim за Linux](https://blog.chatrix.one/posts/gajim-tutorial/). Под **Windows** инсталирайте **Gajim** от [Gajim.org](https://gajim.org/download) и продължете от стъпка 2.
+
+Не знаете кое приложение да изберете? Започнете от [XMPP за начинаещи](https://blog.chatrix.one/posts/XMPP-communication/).
 
 
 ## Мога ли да имам няколко профила, регистрирани на различни сървъри?
